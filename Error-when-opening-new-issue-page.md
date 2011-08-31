@@ -16,3 +16,7 @@ Here's the log:
 `38: <%= call_hook(:view_issues_form_details_bottom, { :issue => @issue, :form => f }) %>`
 `39: `
 `40: <%= wikitoolbar_for 'issue_description' %>`
+
+***
+
+comments
