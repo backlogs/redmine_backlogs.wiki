@@ -1,3 +1,3 @@
 Welcome to the redmine_backlogs wiki!
 
-[[TestPage]]
+[[Installation of Backlogs in Redmine 2.0]]
