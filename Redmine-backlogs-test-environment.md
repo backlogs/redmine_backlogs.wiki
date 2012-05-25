@@ -1,9 +1,9 @@
 The following lines are from the travis configuration:
 
 ```bash
-export PATH_TO_REDMINE=# path to checked out redmine repo
-export PATH_TO_BACKLOGS=# path to checked out backlogs repo
-export WORKSPACE=#path to directory with database.yml file
+export PATH_TO_REDMINE=# path to the redmine repo (will be created)
+export PATH_TO_BACKLOGS=# path to the backlogs repo (will be created)
+export WORKSPACE=#path to directory with database.yml file (database.yml should exist)
 # uncomment one line:
 # export REDMINE_VER=2 # for redmine 2.x
 # export REDMINE_VER=1 # for redmine 1.x
