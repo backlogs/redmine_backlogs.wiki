@@ -28,7 +28,7 @@ Then you install all required gems using bundle
 
 Then you set up your database.yml.
 
-Then you do your migrations. The only difference from usual redmine installation is that rake db:migrate_plugins is not supported anymore. Instead you'll do:
+Then you do your migrations. The only difference from usual redmine installation is that rake db:migrate_plugins is not supported anymore (Hm, actually it is working again in RM 2.0.1). Instead you'll do:
 
     bundle exec rake redmine:plugins:migrate RAILS_ENV=# your environment
 
