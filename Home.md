@@ -1,8 +1,8 @@
 Welcome to the redmine_backlogs wiki!
 
 ## 4 User
-* [[Installation of Backlogs in Redmine 2.0]]
 * [Demo site](http://redminebacklogs.heroku.com/)
+* [[Installation of Backlogs in Redmine 2.0]]
 
 ## 4 Developer
 * [YARD documentation](http://rubydoc.info/github/backlogs/redmine_backlogs/frames)
