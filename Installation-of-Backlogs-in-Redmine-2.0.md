@@ -39,3 +39,7 @@ Then you do your migrations. The only difference from usual redmine installation
 Or backlogs will do it for you:
 
     bundle exec rake redmine:backlogs:install RAILS_ENV=# your environment
+
+If you use ruby 1.9.3, you have to make backlogs.dev file on top of redmine directory:
+
+    touch backlogs.dev
