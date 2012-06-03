@@ -7,7 +7,8 @@ First of all you'll need to clone redmine:
     git checkout 2.0.0
 
 > Unfortunately, there was a bug in Rails 3.2.3 which made it impossible to use Backlogs. https://github.com/rails/rails/issues/5516
-> Upgrade rails to ~> 3.2.5
+
+> Upgrade rails to ~> 3.2.5 to use backlogs
 
 Then you clone the Backlogs to `plugins` folder
 
