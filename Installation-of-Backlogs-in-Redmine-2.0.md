@@ -14,29 +14,24 @@ Then you clone the Backlogs to `plugins` folder
     cd plugins
     git clone https://github.com/backlogs/redmine_backlogs.git redmine_backlogs
     cd redmine_backlogs
-    git checkout master
+    git checkout v0.9.x # use the latest tag
 
 Then you install all required gems using bundle
 
-    # in redmine folder:
-    bundle install # redmine gems
-
-    # to skip development dependencies use this:
+    # in redmine folder
+    # (skip development dependencies)
     bundle install --without test development
 
-    # to install to separate directory
+    # to install to separate directory use --path
     bundle install --path vendor/bundle
 
 Then you set up your database.yml.
 
-Then you do your migrations. The only difference from usual redmine installation is that rake db:migrate_plugins is not supported anymore (Hm, actually it is working again in RM 2.0.1). Instead you'll do:
+Then you execute plugins migrations:
 
     bundle exec rake redmine:plugins:migrate RAILS_ENV=# your environment
 
-Or backlogs will do it for you:
+Use backlogs install script for initial configuration:
 
     bundle exec rake redmine:backlogs:install RAILS_ENV=# your environment
 
-If you use ruby 1.9.3, you have to make backlogs.dev file on top of redmine directory:
-
-    touch backlogs.dev
