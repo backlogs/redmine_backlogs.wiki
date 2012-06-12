@@ -27,6 +27,8 @@ Then you install all required gems using bundle
 
 Then you set up your database.yml.
 
+    # migrate
+    RAILS_ENV=production bundle exec rake db:migrate
     # load redmine defaults
     RAILS_ENV=production bundle exec rake redmine:load_default_data
     # generate secret
