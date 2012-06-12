@@ -27,6 +27,11 @@ Then you install all required gems using bundle
 
 Then you set up your database.yml.
 
+    # load redmine defaults
+    RAILS_ENV=production bundle exec rake redmine:load_default_data
+    # generate secret
+    bundle exec rake generate_secret_token
+
 Then you execute plugins migrations:
 
     bundle exec rake redmine:plugins:migrate RAILS_ENV=# your environment
@@ -34,4 +39,3 @@ Then you execute plugins migrations:
 Use backlogs install script for initial configuration:
 
     bundle exec rake redmine:backlogs:install RAILS_ENV=# your environment
-
