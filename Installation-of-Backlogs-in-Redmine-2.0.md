@@ -21,7 +21,7 @@ Then you install all required gems using bundle
     # in redmine folder
     # (skip development dependencies)
     bundle install --without test development
-
+    # OR
     # to install to separate directory use --path
     bundle install --path vendor/bundle --without test development
 
