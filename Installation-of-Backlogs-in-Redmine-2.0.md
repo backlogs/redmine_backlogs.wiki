@@ -23,7 +23,7 @@ Then you install all required gems using bundle
     bundle install --without test development
 
     # to install to separate directory use --path
-    bundle install --path vendor/bundle
+    bundle install --path vendor/bundle --without test development
 
 Then you set up your database.yml.
 
