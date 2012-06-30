@@ -7,4 +7,4 @@ Welcome to the redmine_backlogs wiki!
 ## 4 Developer
 * [YARD documentation](http://rubydoc.info/github/backlogs/redmine_backlogs/frames)
 * [Travis CI](http://travis-ci.org/#!/backlogs/redmine_backlogs/builds) [![Build Status](https://secure.travis-ci.org/backlogs/redmine_backlogs.png?branch=master)](http://travis-ci.org/backlogs/redmine_backlogs)
-* [[Making a new release]]
+* [[Deployment checklist]]
