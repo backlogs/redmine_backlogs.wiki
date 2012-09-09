@@ -1,11 +1,18 @@
-Create a link to spec in redmine root:
+Create a link to the `spec` folder in redmine root:
 
-`ln -s spec ./plugins/redmine_backlogs/spec`
+```
+cd $REDMINE_ROOT
+ln -s spec ./plugins/redmine_backlogs/spec
+```
 
 Run all tests:
 
-    bundle exec rspec spec
+```
+bundle exec rspec spec
+```
 
 Run a specific test:
 
-    bundle exec rspec spec/some_spec.rb
+```
+bundle exec rspec spec/some_spec.rb
+```
