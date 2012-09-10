@@ -16,6 +16,10 @@ Then you clone the Backlogs to the `plugins` folder
     cd redmine_backlogs
     git checkout v0.9.x # use the latest tag
 
+Backlogs depends on some native gems, so you need to install some native packages:
+
+    sudo apt-get install ruby1.9.1-dev # for ruby 1.9, skip if you're using rvm    
+
 Then you install all the required gems using bundle
 
     # in redmine folder
