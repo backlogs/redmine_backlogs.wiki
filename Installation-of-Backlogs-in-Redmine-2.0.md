@@ -42,10 +42,12 @@ Then you execute plugins migrations:
 
     bundle exec rake redmine:plugins:migrate RAILS_ENV=# your environment
 
-If you need to initialize your story positions based on existing priorities in Redmine (for example, if you've been using Redmine without Scrum and are now moving to Scrum/Backlogs), then execute the following migration (NOTE: this will reset the positions so make sure this is what you really want):
-
-    bundle exec rake redmine:backlogs:position_from_priority RAILS_ENV=# your environment
-
 Use backlogs install script for initial configuration:
 
     bundle exec rake redmine:backlogs:install RAILS_ENV=# your environment
+
+## Optional steps
+
+If you need to initialize your story positions based on existing priorities in Redmine (for example, if you've been using Redmine without Scrum and are now moving to Scrum/Backlogs), then execute the following migration (NOTE: this will reset the positions so make sure this is what you really want):
+
+    bundle exec rake redmine:backlogs:position_from_priority RAILS_ENV=# your environment
